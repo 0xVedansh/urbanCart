@@ -4,17 +4,21 @@ import { Link } from 'react-router-dom';
 const Header = () => {
     return (
       <header>
-        <div className="top-strip py-2">
+        <div className="top-strip py-2 border-t-[1px] border-gray-300 border-b-[1px]">
         <div className="container">
             <div className="flex items-center justify-between">
                 <div className="col1 w-[50%]">
-                    <p className="text-[14px] font-[500]">Get up to 50% off on selected items, limited time only!</p>
+                    <p className="text-[13px] font-[500]">Get up to 50% off on selected items, limited time only!</p>
                 </div>
 
                 <div className="col2 flex items-center justify-end">
-                    <ul>
+                    <ul className="flex items-center gap-3">
                         <li className="list-none">
-                            <Link to="help-center">Help Center</Link>
+                            <Link to="help-center" className="text-[13px] link font-[500] transition">Help Center</Link>
+                        </li>
+
+                        <li className="list-none">
+                            <Link to="order-tracking" className="text-[13px] link font-[500] transition">Order Tracking</Link>
                         </li>
                     </ul>
                 </div>
