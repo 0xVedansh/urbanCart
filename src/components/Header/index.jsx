@@ -41,7 +41,7 @@ const Header = () => {
                 </div>
 
                 
-                <div className="col3 w-[30%]">
+                <div className="col3 w-[30%] flex items-center">
 
                 </div>
             </div>
